@@ -1,0 +1,6 @@
+# Enable auto-env via sdkman_auto_env=true
+# This file configures SDK versions for this project
+
+# Java 25 LTS
+java=25.0.1-open
+
